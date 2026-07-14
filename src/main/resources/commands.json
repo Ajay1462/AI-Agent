@@ -1,0 +1,29 @@
+{
+  "RUN_DASHBOARD": {
+    "command": "mvn test -Dtest=CucumberOptions.TestNGRunner",
+    "description": "Runs the dashboard validation suite",
+    "aliases": [
+      "dashboard",
+      "home page",
+      "homepage",
+      "landing page"
+    ]
+  },
+  "RUN_FAILED_TESTS": {
+    "command": "mvn test -Dtest=CucumberOptions.FailedNGRunner",
+    "description": "Reruns all failed scenarios",
+    "aliases": [
+      "failed",
+      "rerun",
+      "failed tests"
+    ]
+  },
+  "RUN_SMOKE": {
+    "command": "mvn test -Dcucumber.filter.tags=@Smoke",
+    "description": "Runs the smoke test suite",
+    "aliases": [
+      "smoke",
+      "sanity"
+    ]
+  }
+}
